@@ -1,5 +1,13 @@
 # Rapport de Projet — AWS Next Express (PFA)
 
+## Screenshots
+
+![Report title page](screenshots/title-page.png)
+![Report title page on mobile](screenshots/mobile.png)
+
+Title page rendered from the LaTeX source in `sections/title_page.tex` (pdflatex was not available in the capture environment, so this is a faithful HTML rendering of the title page text, not a compiled PDF page).
+
+
 Rapport de projet académique (LaTeX) — *Développement d'une Application Full-Stack avec Méthodologie Scrum*.
 
 Application full-stack Next.js déployée sur AWS (DynamoDB, S3, Docker, Kubernetes) avec pipeline DevOps.
